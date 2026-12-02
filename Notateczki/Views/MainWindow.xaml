@@ -99,14 +99,26 @@
                                          Background="Transparent"
                                          MinHeight="60"/>
 
-                                <Button Grid.Row="1"
+                                <Button 
+                                        Grid.Row="1"
                                         Grid.Column="1"
                                         Content="🗑"
                                         Width="35"
                                         Height="35"
                                         VerticalAlignment="Bottom"
                                         Command="{Binding DataContext.UsunCommand, RelativeSource={RelativeSource AncestorType=ListBox}}"
-                                        CommandParameter="{Binding}"/>
+                                        CommandParameter="{Binding}"
+                                        BorderBrush="#d2fcdc"
+                                        BorderThickness="2"
+                                        ToolTip="Usuń notatkę"
+                                        Foreground="#d2fcdc"
+                                        Background="#23d94e">
+                                    <Button.Resources>
+                                        <Style TargetType="Border">
+                                            <Setter Property="CornerRadius" Value="15"/>
+                                        </Style>
+                                    </Button.Resources>
+                                </Button>
 
                                 <TextBox Grid.Row="2"
                                          Grid.ColumnSpan="2"
