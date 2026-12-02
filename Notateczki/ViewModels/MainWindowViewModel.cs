@@ -82,7 +82,7 @@ namespace Notateczki.ViewModels
         {
             if (parameter is Notatki notatka)
             {
-                Notatki.Remove(notatka);
+                Notatki.Remove(notatka); 
             }
         }
     }
